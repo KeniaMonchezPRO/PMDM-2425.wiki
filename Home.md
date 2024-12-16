@@ -1,6 +1,5 @@
-Welcome to the PMDM-2425 wiki!
+# Welcome to the PMDM-2425 wiki!
 
-Página Principal
-
-Sensores
-https://github.com/KeniaMonchezPRO/PMDM-2425/wiki/Sensores
+**índice:**
+1. Página Principal
+2. <a href="https://github.com/KeniaMonchezPRO/PMDM-2425/wiki/Sensores">Sensores</a>
