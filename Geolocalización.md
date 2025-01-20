@@ -1,1 +1,1 @@
-**Geolocalización**
+**Funcionalidades de la geolocalización**
