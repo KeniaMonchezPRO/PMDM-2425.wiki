@@ -5,3 +5,5 @@
    <br>1.1 <a href="https://github.com/KeniaMonchezPRO/PMDM-2425/wiki/Primera-p%C3%A1gina">Primera página</a>
 
 2. <a href="https://github.com/KeniaMonchezPRO/PMDM-2425/wiki/Sensores">Sensores</a>
+
+3. <a href="https://github.com/KeniaMonchezPRO/PMDM-2425/wiki/Geolocalizaci%C3%B3n">Geolocalización</a>
