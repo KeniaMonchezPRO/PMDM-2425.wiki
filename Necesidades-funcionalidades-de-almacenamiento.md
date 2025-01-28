@@ -1,4 +1,4 @@
-# Almaceamento
+# Almacenamiento
 
 **Logcat:**
 
